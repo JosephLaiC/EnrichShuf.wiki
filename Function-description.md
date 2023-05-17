@@ -1,0 +1,1 @@
+`bedfromfile` Input data.frame at bed format or the path of bed, then convert to grange format.
