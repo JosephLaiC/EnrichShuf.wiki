@@ -1,6 +1,3 @@
-
-## Stat.R
-
 ### ObsExpSTATbyName
 
 Calculate the p-value by comparing the observed value to an empirical model constructed from expected values with specific range of distances (condition).
