@@ -36,11 +36,7 @@ Input the data processed by `RegionAnnoFromData` and tally the occurrences for e
 
 | Parameter | Description |
 | --- | --- |
-| data | Input data.frame or compressed/uncompressed file. Data should be in the format outputted by RegionAnnoFromData . It contain the information of: 
-column 1: Name of the interval for the input factor.
-column 2: Name of the interval for the input element.
-column 3: Relative position information of factors with respect to the nearest element.
-column 4: Distance from the factors to the nearest element. |
+| data | Input data.frame or compressed/uncompressed file. Data should be in the format outputted by RegionAnnoFromData . It contain the information of: <br> column 1: Name of the interval for the input factor. <br> column 2: Name of the interval for the input element. <br> column 3: Relative position information of factors with respect to the nearest element. <br> column 4: Distance from the factors to the nearest element. |
 | intersect | If set to TRUE, the output result will place the number of intersecting peaks (where column 4's "distance" is equal to 0) in the first row. |
 | condition | A list of two numbers separated by a hyphen ("-"). Input the annotated data and tally the occurrences for each condition (e.g., intersections or specific distance ranges). |
 
@@ -53,9 +49,7 @@ Given the input of bin size, minimum, and maximum values, generate intervals fro
 | bin | Interval size of each window. |
 | min | Minimum number of conditions. |
 | max | Maximum number of conditions |
-| type | Could be specify:
-"continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers.
-”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
+| type | Could be specify: <br> "continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers. <br> ”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
 
 ### CountCorrelationByBin
 
@@ -63,18 +57,12 @@ Input the data processed by `RegionAnnoFromData` and tally the occurrences for e
 
 | Parameter | Description |
 | --- | --- |
-| data | Input data.frame or compressed/uncompressed file. Data should be in the format outputted by RegionAnnoFromData . It contain the information of: 
-column 1: Name of the interval for the input factor.
-column 2: Name of the interval for the input element.
-column 3: Relative position information of factors with respect to the nearest element.
-column 4: Distance from the factors to the nearest element. |
+| data | Input data.frame or compressed/uncompressed file. Data should be in the format outputted by RegionAnnoFromData . It contain the information of: <br> column 1: Name of the interval for the input factor. <br> column 2: Name of the interval for the input element. <br> column 3: Relative position information of factors with respect to the nearest element. <br> column 4: Distance from the factors to the nearest element. |
 | intersect | If set to TRUE, the output result will place the number of intersecting peaks (where column 4's "distance" is equal to 0) in the first row. |
 | bin | Interval size of each window. |
 | min | Minimum number of conditions. |
 | max | Maximum number of conditions |
-| count.type | Could be specify:
-"continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers.
-”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
+| count.type | Could be specify: <br> "continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers. <br> ”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
 
 ### ObsExpObj
 
@@ -94,9 +82,7 @@ Create an object that integrates both the observed and expected data by merging 
 | intersect | If set to TRUE, the output result will place the number of intersecting peaks (where column 4's "distance" is equal to 0) in the first row. |
 | condition | A list of two numbers separated by a hyphen ("-"). Input the annotated data and tally the occurrences for each condition (e.g., intersections or specific distance ranges). |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of:
-”mclapply”: Apply malapply to perform the run in parallel.
-”bplapply”: Apply bplapply to perfrom the run in parallel. |
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
 ### ObsExpObjEachBin
 
@@ -117,10 +103,6 @@ Create an object that integrates both the observed and expected data by merging 
 | bin | Interval size of each window. |
 | min | Minimum number of conditions. |
 | max | Maximum number of conditions |
-| count.type | Could be specify:
-"continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers.
-”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
+| count.type | Could be specify: <br> "continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers. <br> ”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of:
-”mclapply”: Apply malapply to perform the run in parallel.
-”bplapply”: Apply bplapply to perfrom the run in parallel. |
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
