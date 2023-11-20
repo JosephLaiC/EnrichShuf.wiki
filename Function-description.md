@@ -214,7 +214,7 @@ Input the object produced by `FactorElementCorObj` and `ShufFactorElementCorObj`
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
 | parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
-### binomialPeakCompile
+## binomialPeakCompile
 
 Perform the statistic to identify factor-enriched element by comparing observed with expected compile information with binomial test.
 
