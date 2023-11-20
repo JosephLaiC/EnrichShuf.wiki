@@ -1,4 +1,4 @@
-# InputDATA.R
+# **InputDATA.R**
 
 ## FactorElementCorrelate
 
@@ -105,7 +105,7 @@ Create an object that integrates both the observed and expected data by merging 
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
 | parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |  
 
-# Stat.R
+# **Stat.R**
 
 ## ObsExpSTATbyName
 
@@ -167,4 +167,62 @@ Associate two interval-based factors on the genome within elements, compute thei
 | random.num (random.n) | Times of randomization. |
 | log.p | If set to TRUE, the logarithm of the p-value will be returned. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of:<br> ”mclapply”: Apply malapply to perform the run in parallel.<br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
+| parallel.type | Could be specify one of:<br> ”mclapply”: Apply malapply to perform the run in parallel.<br> ”bplapply”: Apply bplapply to perfrom the run in parallel. | 
+
+# **CompilePeak.R**
+
+## FactorElementCorObj
+
+Associate the factors to each element with specified distance, and compile the information to an object.
+
+| Parameter | Description |
+| --- | --- |
+| element | Input the element data.frame or the path to bed file. |
+| factor | Input the factor data.frame or the path to the bed file. |
+| dist | Distance information for associating factors to each element. |
+| strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
+| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
+
+## ShufFactorElementCorObj
+
+Shuffle factors across the genome, then associate them to each element with specified distance, and compile the information to an object.
+
+| Parameter | Description |
+| --- | --- |
+| element | Input the element data.frame or the path to bed file. |
+| factor | Input the factor data.frame or the path to the bed file. |
+| dist | Distance information for associating factors to each element. |
+| strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
+| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
+| genome | This parameter specifies the data or file path containing the names and sizes of chromosomes or contigs. Each name-size pair should be listed on a separate line and delimited by a tab. |
+| incl | The interval information to include the input regions. |
+| excl | The interval information to exclude the input regions. |
+| seed | A number used to initialize the random character generator in R, ensuring consistent results. |
+
+## CompileInfo
+
+Input the object produced by `FactorElementCorObj` and `ShufFactorElementCorObj`, and filter them for proper statistic. 
+
+| Parameter | Description |
+| --- | --- |
+| data | Input the element data.frame or the path to bed file. |
+| factor | Input the factor data.frame or the path to the bed file. |
+| dist | Distance information for associating factors to each element. |
+| strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
+| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
+
+### binomialPeakCompile
+
+Perform the statistic to identify factor-enriched element by comparing observed with expected compile information with binomial test.
+
+| Parameter | Description |
+| --- | --- |
+| data | Input the element data.frame or the path to bed file. |
+| factor | Input the factor data.frame or the path to the bed file. |
+| dist | Distance information for associating factors to each element. |
+| strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
+| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. | 
