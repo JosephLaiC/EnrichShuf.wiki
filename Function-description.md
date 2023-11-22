@@ -203,26 +203,22 @@ Shuffle factors across the genome, then associate them to each element with spec
 
 ## CompileInfo
 
-Input the object produced by `FactorElementCorObj` and `ShufFactorElementCorObj`, and filter them for proper statistic. 
+Transform the data, which includes associated factors for each element along with their distances, into a data list.
 
 | Parameter | Description |
 | --- | --- |
-| data | Input the element data.frame or the path to bed file. |
-| factor | Input the factor data.frame or the path to the bed file. |
-| dist | Distance information for associating factors to each element. |
-| strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
-| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
+| data | The data included factors associated with each element, along with their distances. |
+| dist | Distance to include associating factors to each element. |
+| intersect | If set to TRUE, results will include the factor intersect with elements. |
+| include | Could be specified one of the: <br> ”all”: Include all factors associated with elements. <br> ”upstream”: Include all factors associated with elements at upstream. <br> ”downstream”: Include all factors associated with elements at downstream. |
 
 ## binomialPeakCompile
 
-Perform the statistic to identify factor-enriched element by comparing observed with expected compile information with binomial test.
+Compare the observed compilation information with the expected compilation information using a binomial distribution.
 
 | Parameter | Description |
 | --- | --- |
-| data | Input the element data.frame or the path to bed file. |
-| factor | Input the factor data.frame or the path to the bed file. |
-| dist | Distance information for associating factors to each element. |
-| strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
+| observe | The observe compile information. |
+| expect.data | The expect compile information. Typically will be a list. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. | 
+| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
