@@ -124,8 +124,9 @@ Calculate the p-value by comparing the observed value to an empirical model cons
 | Parameter | Description |
 | --- | --- |
 | data (object) | The input object contained the information of observed and expected number. |
-| name (condition) | A character used to extract a specific object for calculating significance by comparing observed values with empirical models built from expected values. |
 | log.p | If set to TRUE, the logarithm of the p-value will be returned. |
+| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
+| parallel.type | Could be specify one of:<br> ”mclapply”: Apply malapply to perform the run in parallel.<br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
 ## randomFactor
 
