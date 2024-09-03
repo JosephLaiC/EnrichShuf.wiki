@@ -80,7 +80,6 @@ Create an object that integrates both the observed and expected data by merging 
 | intersect | If set to TRUE, the output result will place the number of intersecting peaks (where column 4's "distance" is equal to 0) in the first row. |
 | condition | A list of two numbers separated by a hyphen ("-"). Input the annotated data and tally the occurrences for each condition (e.g., intersections or specific distance ranges). |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
 ## ObsExpObjEachBin
 
@@ -102,8 +101,7 @@ Create an object that integrates both the observed and expected data by merging 
 | min | Minimum number of conditions. |
 | max | Maximum number of conditions |
 | count.type | Could be specify: <br> "continue" - Output a string of intervals with the range of distances between 0 and a series of consecutive numbers. <br> ”eachBin”- Output a string of intervals based on specified bin sizes, dividing the range of distances into equal segments. |
-| parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |  
+| parallel | If a number greater than 1 is assigned, the function will run in parallel. | 
 
 # **Stat.R**
 
@@ -126,7 +124,6 @@ Calculate the p-value by comparing the observed value to an empirical model cons
 | data (object) | The input object contained the information of observed and expected number. |
 | log.p | If set to TRUE, the logarithm of the p-value will be returned. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of:<br> ”mclapply”: Apply malapply to perform the run in parallel.<br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
 ## randomFactor
 
@@ -150,7 +147,6 @@ Determine significance by associating factors with elements in the complete list
 | random.num (random.n) | Times of randomization. |
 | log.p | If set to TRUE, the logarithm of the p-value will be returned. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of:<br> ”mclapply”: Apply malapply to perform the run in parallel.<br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
 ## twoFactorElementSTAT
 
@@ -168,7 +164,6 @@ Associate two interval-based factors on the genome within elements, compute thei
 | random.num (random.n) | Times of randomization. |
 | log.p | If set to TRUE, the logarithm of the p-value will be returned. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of:<br> ”mclapply”: Apply malapply to perform the run in parallel.<br> ”bplapply”: Apply bplapply to perfrom the run in parallel. | 
 
 # **CompilePeak.R**
 
@@ -183,7 +178,6 @@ Associate the factors to each element with specified distance, and compile the i
 | dist | Distance information for associating factors to each element. |
 | strand | If set to TRUE, it means that the input element contains strand information in column 6, and the analysis will take the strand information into consideration. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
 
 ## ShufFactorElementCorObj
 
@@ -222,4 +216,3 @@ Compare the observed compilation information with the expected compilation infor
 | observe | The observe compile information. |
 | expect.data | The expect compile information. Typically will be a list. |
 | parallel | If a number greater than 1 is assigned, the function will run in parallel. |
-| parallel.type | Could be specify one of: <br> ”mclapply”: Apply malapply to perform the run in parallel. <br> ”bplapply”: Apply bplapply to perfrom the run in parallel. |
